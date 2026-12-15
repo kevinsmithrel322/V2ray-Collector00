@@ -1,3 +1,2 @@
-socks5://q0LB0jjF:zku3Z7LD@151.246.90.253:42000#%F0%9F%91%81100@oneclickvpnkeys
-socks5://test123:test123@23.158.200.158:1080#%F0%9F%91%8195@oneclickvpnkeys
-socks5://y2stTQnf:wj2sNvDu@45.201.36.125:62000#%F0%9F%91%8199@oneclickvpnkeys
+socks5://45.61.188.134:44499#
+socks5://ufCobhydz4Wd:JdFlrZhqHP@69.16.157.244:1080#%E2%9D%87%EF%B8%8F32@oneclickvpnkeys
